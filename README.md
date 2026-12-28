@@ -1,5 +1,7 @@
 # 🏥 School Doctor Project
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for how the pieces fit together.
+
 > Plataforma médica inteligente para análisis de radiografías pulmonares con diagnóstico asistido por IA.
 
 ---
